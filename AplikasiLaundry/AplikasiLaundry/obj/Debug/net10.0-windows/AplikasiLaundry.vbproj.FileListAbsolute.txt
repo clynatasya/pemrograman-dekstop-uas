@@ -1,0 +1,17 @@
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\obj\Debug\net10.0-windows\AplikasiLaundry.FormLogin.resources
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\obj\Debug\net10.0-windows\AplikasiLaundry.FormMain.resources
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\obj\Debug\net10.0-windows\AplikasiLaundry.vbproj.GenerateResource.cache
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\obj\Debug\net10.0-windows\AplikasiLaundry.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\obj\Debug\net10.0-windows\AplikasiLaundry.AssemblyInfoInputs.cache
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\obj\Debug\net10.0-windows\AplikasiLaundry.AssemblyInfo.vb
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\obj\Debug\net10.0-windows\AplikasiLaundry.vbproj.CoreCompileInputs.cache
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\bin\Debug\net10.0-windows\AplikasiLaundry.exe
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\bin\Debug\net10.0-windows\AplikasiLaundry.deps.json
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\bin\Debug\net10.0-windows\AplikasiLaundry.runtimeconfig.json
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\bin\Debug\net10.0-windows\AplikasiLaundry.dll
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\bin\Debug\net10.0-windows\AplikasiLaundry.pdb
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\obj\Debug\net10.0-windows\AplikasiLaundry.dll
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\obj\Debug\net10.0-windows\refint\AplikasiLaundry.dll
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\obj\Debug\net10.0-windows\AplikasiLaundry.pdb
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\obj\Debug\net10.0-windows\AplikasiLaundry.genruntimeconfig.cache
+C:\Users\VICTUS\source\repos\AplikasiLaundry\AplikasiLaundry\obj\Debug\net10.0-windows\ref\AplikasiLaundry.dll
